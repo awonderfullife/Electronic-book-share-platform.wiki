@@ -47,6 +47,7 @@ GET /api/v1/list
 
 | name       | type    | notes    |
 |------------|---------|----------|
+| name       | string  | optional |
 | catagory   | string  | optional |
 | sortby     | string  | optional |
 | score_low  | integer | optional |
@@ -91,7 +92,11 @@ Status: 200
 json
 {
   "name": "软件工程",
-  "score": "100",
+  "score": 100,
+  "rate": 5,
+  "description": "blah",
+  "author": "jian cao",
+  "catagory": "computer science",
   "img_url": "http://placehold.it/350x150",
   "uploader": "admin",
   "created_at": "2017-05-06T13:28:03",
