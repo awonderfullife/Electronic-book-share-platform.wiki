@@ -11,7 +11,8 @@ the return is a list of suitable EBookID with sorted by DESC
 `[...] SQLProvider.filterEbook(name="",catagory="",sortby="EBookID",score_low=0,score_high=1000,page=0)`    
 ## Get EBook info  
 call the `getEBookInfo` function and get return list  
-`[name, type, notes] SQLProvider.getEBookInfo(EBookID)`  
+`[name, type, author] SQLProvider.getEBookInfo(EBookID)`  
+Note: Some required information like `img_url`, `score`, `create_time`, `update_time` are not included. 
 ## Update an EBook  
 get information about a book from it's ID, call the `updateEBookInfo` and get the bool value return  
 `bool SQLProvider.updateEBookInfo(EBookID, name, type, notes)`  
