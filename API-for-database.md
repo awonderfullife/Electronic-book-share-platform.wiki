@@ -6,10 +6,11 @@ to modify the user infomation through useID, call the `updateUserInfo` function 
 `bool SQLProvider.updateUserInfo(userID, userName, phoneNum)`  
 ## Fetch EBook list with some constraints  
 call the `filterEbook` function and get the return list  
+you should notice that, page means get book with page_num >= page  
 `[...] SQLProvider.filterEbook(name=,catagory=,sortby=,score_low=,score_high=,page=)`    
 ## Get EBook info  
 call the `getEBookInfo` function and get return list  
 `[name, type, notes] SQLProvider.getEBookInfo(EBookID)`  
 ## Update an EBook  
-call the `updateEBookInfo` and get the bool value return  
+get information about a book from it's ID, call the `updateEBookInfo` and get the bool value return  
 `bool SQLProvider.updateEBookInfo(EBookID, name, type, notes)`  
