@@ -2,7 +2,7 @@
 call the `getUserInfo` function and get the return list  
 `[name, email, phone] SQLProvider.getUserInfo(userID)` 
 ## Update user information  
-call the `updateUserInfo` function and get the bool value return  
+to modify the user infomation through useID, call the `updateUserInfo` function and get the bool value return  
 `bool SQLProvider.updateUserInfo(userID, userName, phoneNum)`  
 ## Fetch EBook list with some constraints  
 call the `filterEbook` function and get the return list  
