@@ -8,7 +8,7 @@ to modify the user infomation through useID, call the `updateUserInfo` function 
 call the `filterEbook` function and get the return list  
 you should notice that, page means get book with page_num >= page  
 the return is a list of suitable EBookID with sorted by DESC  
-`[...] SQLProvider.filterEbook(name=,catagory=,sortby=,score_low=,score_high=,page=)`    
+`[...] SQLProvider.filterEbook(name="",catagory="",sortby="EBookID",score_low=0,score_high=1000,page=0)`    
 ## Get EBook info  
 call the `getEBookInfo` function and get return list  
 `[name, type, notes] SQLProvider.getEBookInfo(EBookID)`  
