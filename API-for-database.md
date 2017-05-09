@@ -16,3 +16,35 @@ Note: Some required information like `img_url`, `score`, `create_time`, `update_
 ## Update EBook information  
 get information about a book from it's ID, call the `updateEBookInfo` and get the bool value return  
 `bool SQLProvider.updateEBookInfo(EBookID, name, type, score)`  
+
+###Needed
+## Get EBook infomation 
+**Return Data**
+
+| name         | type    |
+|--------------|---------|
+| bookname     | string  |
+| booktype     | string  | 
+| booknotes    | string  |
+| score        | integer |
+| rate         | float   |
+| download_time| integer |
+| author       | string  |
+| img_url      | string  |
+| uploader     | string  |
+| created_at   | string  |
+| updated_at   | string  |
+
+
+## Fetch EBook list with some constraints 
+**Return List Should Contain**
+
+| name         | type    |
+|--------------|---------|
+| bookname     | string  |
+| score        | integer |
+| bookid       | string  |
+| img_url      | string  |
+| uploader     | string  |
+| created_at   | string  |
+| updated_at   | string  |
