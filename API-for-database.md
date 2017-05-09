@@ -1,6 +1,6 @@
 ## Get user information  
 call the `getUserInfo` function and get the return list  
-`[name, email, phone] SQLProvider.getUserInfo(userID)` 
+`[name, email, phone, score] SQLProvider.getUserInfo(userID)` 
 ## Update user information  
 to modify the user infomation through useID, call the `updateUserInfo` function and get the bool value return  
 `bool SQLProvider.updateUserInfo(userID, userName, phoneNum)`  
