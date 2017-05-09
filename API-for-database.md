@@ -17,7 +17,7 @@ Note: Some required information like `img_url`, `score`, `create_time`, `update_
 get information about a book from it's ID, call the `updateEBookInfo` and get the bool value return  
 `bool SQLProvider.updateEBookInfo(EBookID, name, type, score)`  
 
-###Needed
+#Needed
 ## Get EBook infomation 
 **Return Data**
 
