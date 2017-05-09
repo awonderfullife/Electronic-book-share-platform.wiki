@@ -17,6 +17,7 @@ json
   "name": "BENCHMARK",
   "email": "benchmark@example.com",
   "phone": "12345678901"
+  "score": 10000,
 }
 ```
 
@@ -121,4 +122,41 @@ POST /api/v1/ebook
 **Response**
 ```
 Status: 200
+```
+
+### Try to download EBook
+```
+GET /api/v1/download_verify
+```
+**Params**
+
+| name | type   | notes    |
+|------|--------|----------|
+| id   | string | required |
+
+**Response**
+
+One can download
+```
+Status: 200
+
+json
+{
+  "current_score": 100,
+}
+```
+
+Not logged in
+```
+Status: 400
+```
+
+Need more score
+```
+Status: 500
+
+json
+{
+  "current_score": 100,
+}
 ```
