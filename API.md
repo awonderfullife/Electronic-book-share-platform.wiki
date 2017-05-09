@@ -119,6 +119,7 @@ POST /api/v1/ebook
 |----------|--------|----------|
 | name     | string | required |
 | catagory | string | required |
+| notes    | string | required |
 | score    | int    | required |
 
 **Response**
