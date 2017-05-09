@@ -1,6 +1,8 @@
 # API specification
 Fake RESTful API, session-based authentication.
 
+You can use [this](http://www.tablesgenerator.com/markdown_tables) to generate markdown table and [this](https://jsonformatter.org) to format json.
+
 ## User
 All info related to the currently signed in user.
 
