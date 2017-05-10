@@ -97,7 +97,7 @@ json
   "score": 100,
   "rate": 5,
   "description": "blah",
-  "download_time": 999,
+  "download_times": 999,
   "author": "jian cao",
   "catagory": "computer science",
   "img_url": "http://placehold.it/350x150",
