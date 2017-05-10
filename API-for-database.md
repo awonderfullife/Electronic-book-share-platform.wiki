@@ -70,3 +70,5 @@ getEBookInfo2(EBookID) will return a List contain the above data in order
 | updated_at   | modifyEBookUpdateTime(EBookID, string)|
 
 All these api function receive two parameters, the first is EBookID and the second is the attribute value to modified to.  
+All these api funtion will return true when they finished, however there is no exception handle now.   
+ 
