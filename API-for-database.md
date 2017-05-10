@@ -34,6 +34,7 @@ get information about a book from it's ID, call the `updateEBookInfo` and get th
 | uploader      | string  |
 | created_at    | string  |
 | updated_at    | string  |
+
 SQL API:  
 getEBookInfo(EBookID) will return a List contain the above data in order   
 
@@ -49,5 +50,6 @@ getEBookInfo(EBookID) will return a List contain the above data in order
 | uploader     | string  |
 | created_at   | string  |
 | updated_at   | string  |
+
 SQL API:
 getEBookInfo2(EBookID) will return a List contain the above data in order   
