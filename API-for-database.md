@@ -21,19 +21,19 @@ get information about a book from it's ID, call the `updateEBookInfo` and get th
 ## Get EBook infomation 
 **Return Data**
 
-| name         | type    |
-|--------------|---------|
-| bookname     | string  |
-| booktype     | string  | 
-| booknotes    | string  |
-| score        | integer |
-| rate         | float   |
-| download_time| integer |
-| author       | string  |
-| img_url      | string  |
-| uploader     | string  |
-| created_at   | string  |
-| updated_at   | string  |
+| name          | type    |
+|---------------|---------|
+| bookname      | string  |
+| booktype      | string  | 
+| booknotes     | string  |
+| score         | integer |
+| rate          | float   |
+| download_times| integer |
+| author        | string  |
+| img_url       | string  |
+| uploader      | string  |
+| created_at    | string  |
+| updated_at    | string  |
 
 
 ## Fetch EBook list with some constraints 
