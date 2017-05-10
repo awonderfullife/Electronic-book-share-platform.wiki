@@ -53,3 +53,20 @@ getEBookInfo(EBookID) will return a List contain the above data in order
 
 SQL API:
 getEBookInfo2(EBookID) will return a List contain the above data in order   
+
+## API for modify attributes about EBook  
+| attribute    | api function |
+|--------------|--------------|
+| bookname     | modifyEBookName(EBookID, string)|
+| booktype      | modifyEBookType(EBookID, string)| 
+| booknotes     | modifyEBookNotes(EBookID, string)|
+| score        | modifyEBookScore(EBookID, int)|
+| rate          | modifyEBookRate(EBookID, float)|
+| download_times| modifyEBookDlTimes(EBookID, int)|
+| author        | modifyEBookAuthor(EBookID, string)|
+| img_url      | modifyEBookURL(EBookID, string)|
+| uploader     | modifyEBookUploader(EBookID, string)|
+| created_at   | modifyEBookCreateTime(EBookID, string)|
+| updated_at   | modifyEBookUpdateTime(EBookID, string)|
+
+All these api function receive two parameters, the first is EBookID and the second is the attribute value to modified to.  
