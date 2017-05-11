@@ -72,3 +72,15 @@ getEBookInfo2(EBookID) will return a List contain the above data in order
 All these api function receive two parameters, the first is EBookID and the second is the attribute value to modified to.  
 All these api funtion will return true when they finished, however there is no exception handle now.   
  
+# New API Needed
+call the `userPurchasEBook` function:                                                                 
+(1)add the EBook to the purchased list of user                                            
+(2)the `download_times` of the ebook ++                                                           
+(3)the `score` of the user -= EBookScore                                
+`bool SQLProvider.userPurchasEBook(email, EBookID, EBookScore)`  
+
+call the `userEBookAccess` function and check whether the EBook is int the purchased list of user                                 
+`bool SQLProvider.userEBookAccess(email, EBookID)` 
+
+call the `GetEBookFilename` function and return the filename of the EBook according to the EBookID.                     
+`filename SQLProvider.GetEBookFilename(EBookID)` 
