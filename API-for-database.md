@@ -76,3 +76,4 @@ All these api funtion will return true when they finished, however there is no e
 modifyUserScore(Mail, newScore)  
 addUserRBook(Mail, EBookID)  
 checkUserEBook(Mail, EBookID)  
+getEBookFileName(EBookID)  
