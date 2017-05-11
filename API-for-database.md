@@ -75,7 +75,7 @@ All these api funtion will return true when they finished, however there is no e
 # New API Needed
 call the `userPurchasEBook` function:                                                                 
 (1)add the EBook to the purchased list of user                                            
-(2)the `download_times` of the ebook ++                                                           
+(2)the `download_times` of the EBook ++                                                           
 (3)the `score` of the user -= EBookScore                                
 `bool SQLProvider.userPurchasEBook(email, EBookID, EBookScore)`  
 
