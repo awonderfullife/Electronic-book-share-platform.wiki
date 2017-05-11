@@ -125,9 +125,9 @@ POST /api/v1/ebook
 Status: 200
 ```
 
-### Try to download EBook
+### Try to purchase EBook
 ```
-GET /api/v1/download_verify
+GET /api/v1/purchase_verify
 ```
 **Params**
 
@@ -137,7 +137,7 @@ GET /api/v1/download_verify
 
 **Response**
 
-One can download
+One can purchase
 ```
 Status: 200
 
@@ -159,5 +159,48 @@ Status: 500
 json
 {
   "current_score": 100,
+}
+```
+
+### Purchase an EBook
+```
+GET /api/v1/purchase
+```
+
+Same as `/api/v1/purchase_verify`
+
+用户在点击购买到确认购买的过程中可能购买了其他电子书导致积分不足，或者登出，
+因此在购买前仍需重新验证。
+
+### Whether the user has purchased an EBook
+```
+GET /api/v1/purchased
+```
+
+**Params**
+
+| name | type   | notes    |
+|------|--------|----------|
+| id   | string | required |
+
+**Response**
+
+Yes
+```
+Status: 200
+
+json
+{
+  "purchased": true,
+}
+```
+
+No
+```
+Status: 200
+
+json
+{
+  "purchased": false,
 }
 ```
