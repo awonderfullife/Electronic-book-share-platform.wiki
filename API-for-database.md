@@ -77,3 +77,37 @@ modifyUserScore(Mail, newScore)
 addUserRBook(Mail, EBookID)  
 checkUserEBook(Mail, EBookID)  
 getEBookFileName(EBookID)  
+
+
+# TmpUser Table
+This table is used to store information of user which had ready submit register request but haven't click the verify link yet.  
+
+| name           | type    |
+|----------------|---------|
+| vid            | string  |
+| id             | string  |
+| username       | string  |
+| password_hash  | string  |
+| register_time  | int     |
+
+
+
+## Add a new tmp user  
+`void add_temp_user(vid,info_list)`  
+`info_list` contains `[id,username,password_hash,reigster_time]`  
+`vid`: generated randomly and should be primitive key in database  
+`register_time`: a int that records the time user send register request  
+
+## Get a tmp user
+`[id,username,password_hash,reigster_time] get_temp_user(vid)`  
+Select a user from TmpUserTable by vid, return None if non-existence 
+
+## Validate a tmp user  
+`validate_temp_user(vid)`  
+Delete this vid with its related information from `TmpUserTable`
+
+
+
+
+
+
