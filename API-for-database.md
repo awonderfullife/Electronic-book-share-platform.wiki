@@ -78,6 +78,9 @@ addUserRBook(Mail, EBookID)
 checkUserEBook(Mail, EBookID)  
 getEBookFileName(EBookID)  
 
+removeUser(id)  
+Description: `id` is a email address that a user use when register the account.
+
 
 # TmpUser Table
 This table is used to store information of user which had ready submit register request but haven't click the verify link yet.  
