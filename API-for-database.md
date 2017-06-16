@@ -74,8 +74,8 @@ All these api funtion will return true when they finished, however there is no e
  
 # New API Provided
 modifyUserScore(Mail, newScore)  
-addUserRBook(Mail, EBookID)  
-checkUserEBook(Mail, EBookID)  
+~~addUserRBook(Mail, EBookID)~~  
+~~checkUserEBook(Mail, EBookID)~~  
 getEBookFileName(EBookID)  
 
 removeUser(id)  
@@ -108,6 +108,38 @@ Select a user from TmpUserTable by vid, return None if non-existence
 ## Validate a tmp user  
 `validate_temp_user(vid)`  
 Delete this vid with its related information from `TmpUserTable`
+
+# New Table API required in 2017/06/16  
+Notice: Each table may contain duplicate user_id or book_id.  
+API Explanation:  
+add: add a row in table with user_id and book_id  
+check: check the existence of row in table with user_id and book_id  
+delete: delete a row in table with user_id and book_id    
+get: get all book_id whose user_id matched required book_id  
+
+## Table for User Purchased List  
+add_user_purchased_EBook(user_id, book_id)  
+check_user_purchased_EBook(user_id, book_id)  
+delete_user_purchased_EBook(user_id, book_id)  
+get_user_purchased_EBook_list(user_id)  
+
+
+## Table for User Favored List  
+add_user_favored_EBook(user_id, book_id)  
+check_user_favored_EBook(user_id, book_id)  
+delete_user_favored_EBook(user_id, book_id)  
+get_user_favored_EBook_list(user_id)  
+
+## Table for User Uploaded List  
+add_user_uploaded_EBook(user_id, book_id)  
+check_user_uploaded_EBook(user_id, book_id)  
+delete_user_uploaded_EBook(user_id, book_id)  
+get_user_uploaded_EBook_list(user_id)  
+
+
+
+
+
 
 
 
