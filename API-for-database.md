@@ -113,13 +113,13 @@ Delete this vid with its related information from `TmpUserTable`
 Notice: Each table may contain duplicate user_id or book_id.  
 API Explanation:  
 add: add a row in table with user_id and book_id  
-return: true if succeed
+return: true if succeed  
 check: check the existence of row in table with user_id and book_id  
-return: true if exists
+return: true if exists  
 delete: delete a row in table with user_id and book_id    
-return: true if succeed
+return: true if succeed  
 get: get all book_id whose user_id matched required book_id  
-return: list
+return: list  
 ## Table for User Purchased List  
 add_user_purchased_EBook(user_id, book_id)  
 check_user_purchased_EBook(user_id, book_id)  
