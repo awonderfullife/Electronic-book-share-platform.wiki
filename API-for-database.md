@@ -139,6 +139,14 @@ check_user_uploaded_EBook(user_id, book_id)
 delete_user_uploaded_EBook(user_id, book_id)  
 get_user_uploaded_EBook_list(user_id)  
 
+## Attention  
+Some value returned from database have redundant spaces, it is recommended to remove them in database API.  
+
+## Table for EBook Database  
+add_EBook()
+
+
+
 
 
 
