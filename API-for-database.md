@@ -142,10 +142,13 @@ get_user_uploaded_EBook_list(user_id)
 ## Attention  
 Some value returned from database have redundant spaces, it is recommended to remove them in database API.  
 
-## Table for EBook Database  
-add_EBook()
-
-
+## Table for User Database  
+Origin API:  
+`bool set_password(self, id, username, password_hash)`  
+New API:
+`bool set_password(self, id, password_hash)`  
+`bool set_username(self, id, username)`  
+Attention: New APIs should use UPDATE word in SQL  
 
 
 
