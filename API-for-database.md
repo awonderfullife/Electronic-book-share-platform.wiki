@@ -139,6 +139,11 @@ check_user_uploaded_EBook(user_id, book_id)
 delete_user_uploaded_EBook(user_id, book_id)  
 get_user_uploaded_EBook_list(user_id)  
 
+## Table for EBook filename & stored name  
+add_EBook_FileStoredName(EBookID, filename, storedname)  
+delete_EBook_FileStoredName(self,EBookID)  
+get_EBook_FileStoredName(self, EBookID)  
+
 ## Attention  
 Some value returned from database have redundant spaces, it is recommended to remove them in database API.  
 
