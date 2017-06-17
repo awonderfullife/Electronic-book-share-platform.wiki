@@ -159,8 +159,10 @@ Attention: New APIs should use UPDATE word in SQL
 Add a ebook into database with information  
 `add_ebook(id ,url,name,score,rate,download_times,description, author,category,img_url,uploader,created_time,updated_time)`  
 Delete a ebook via its id  
-`delete_ebook(id)`
-
+`delete_ebook(id)`  
+delete_user_favored_ebookid(book_id)  
+delete_user_uploaded_ebookid(book_id)  
+delete_user_purchased_ebookid(book_id)  
 
 
 
