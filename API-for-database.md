@@ -158,6 +158,9 @@ Attention: New APIs should use UPDATE word in SQL
 ## Table for EBook Database  
 Add a ebook into database with information  
 `add_ebook(id ,url,name,score,rate,download_times,description, author,category,img_url,uploader,created_time,updated_time)`  
+Delete a ebook via its id  
+`delete_ebook(id)`
+
 
 
 
